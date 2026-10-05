@@ -258,7 +258,7 @@ a, button, .card, .nav a, img, .btn {
 /* ========== CARDS (usluge / projekti) ========== */
 .cards {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr !important;
   gap: 24px;
   margin-top: 40px;
 }
