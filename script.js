@@ -6,8 +6,9 @@ document.addEventListener('DOMContentLoaded', () => {
     '.section, .card, .project-card, .hero-text'
   );
   revealTargets.forEach(el => {
-    // project-card se prikazuje odmah (bez scroll efekta)
-    if (!el.classList.contains('hero-text') && !el.classList.contains('project-card')) el.classList.add('reveal');
+    // Sekcije i kartice sa projektima se prikazuju odmah (bez scroll efekta)
+    if (el.classList.contains('hero-text') || el.classList.contains('project-card') || el.querySelector('.project-card')) return;
+    el.classList.add('reveal');
   });
 
   const io = new IntersectionObserver((entries) => {
