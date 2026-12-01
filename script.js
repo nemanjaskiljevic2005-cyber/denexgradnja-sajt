@@ -34,6 +34,11 @@ document.addEventListener('DOMContentLoaded', () => {
   overlay.className = 'page-transition';
   document.body.appendChild(overlay);
 
+  // Pri povratku nazad (back/forward keš) ukloni zatamnjenje
+  window.addEventListener('pageshow', () => {
+    overlay.classList.remove('active');
+  });
+
   document.querySelectorAll('a[href]').forEach(link => {
     const href = link.getAttribute('href');
     if (!href) return;
